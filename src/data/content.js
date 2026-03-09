@@ -1,5 +1,5 @@
 export const content = {
-  name: "NAJIMI Mimoune ",
+  name: "NAJIMI Mimoune",
   title: "AI || Data Engineer || Data Analyst",
   location: "Paris, France",
   email: "mimoune.najimi@gmail.com",
